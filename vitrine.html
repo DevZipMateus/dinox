@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine — Dinox</title>
+  <meta name="description" content="Vitrine online Dinox — navegue pelo catálogo completo de produtos, equipamentos e mobiliários para cozinhas profissionais.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ── VITRINE PAGE ── */
+    html, body {
+      overflow: hidden;
+      height: 100%;
+      margin: 0;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar { display: none; }
+
+    /* Força header sempre sólido nesta página */
+    #header {
+      background: rgba(12,12,12,.97) !important;
+      box-shadow: 0 2px 20px rgba(0,0,0,.6) !important;
+    }
+    #header .header-inner { height: 80px !important; }
+    #header .logo-wrap { padding: 7px 16px; }
+    #header .logo-wrap img { height: 50px; }
+
+    /* Iframe wrapper */
+    #vitrineWrap {
+      position: fixed;
+      top: 80px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    #vitrineFrame {
+      display: block;
+      width: 100%;
+      border: none;
+      height: 100%;
+    }
+
+    /* Esconde scroll em mobile também */
+    @media (max-width: 1023px) {
+      #vitrineWrap { top: 64px; }
+      #header .header-inner { height: 64px !important; }
+    }
+    @media (max-width: 480px) {
+      #vitrineWrap { top: 60px; }
+      #header .header-inner { height: 60px !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header idêntico ao site — links apontam para index.html -->
+  <header id="header">
+    <div class="header-inner container">
+      <a href="index.html" class="header-logo">
+        <div class="logo-wrap">
+          <img src="images/logo.png" alt="Dinox Instalações Comerciais">
+        </div>
+      </a>
+
+      <nav id="desktopNav" aria-label="Menu principal">
+        <a href="index.html#inicio"    class="nav-link">Início</a>
+        <a href="index.html#solucoes"  class="nav-link">Soluções</a>
+        <a href="index.html#produtos"  class="nav-link">Produtos</a>
+        <a href="index.html#sobre"     class="nav-link">Sobre</a>
+        <a href="index.html#planos"    class="nav-link">Planos</a>
+        <a href="index.html#galeria"   class="nav-link">Galeria</a>
+        <a href="index.html#contato"   class="nav-link">Contato</a>
+        <a href="vitrine.html" class="nav-link nav-vitrine active">
+          <i class="fas fa-store"></i> Vitrine
+        </a>
+        <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="btn-nav-cta" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Orçamento
+        </a>
+      </nav>
+
+      <button id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Overlay mobile -->
+  <div id="navOverlay" aria-hidden="true"></div>
+
+  <!-- Menu mobile -->
+  <nav id="navMenu" aria-label="Menu mobile">
+    <button id="navClose" aria-label="Fechar menu"><i class="fas fa-times"></i></button>
+    <div class="mob-logo">
+      <img src="images/logo.png" alt="Dinox">
+    </div>
+    <a href="index.html"          class="nav-link">Início</a>
+    <a href="index.html#solucoes" class="nav-link">Soluções</a>
+    <a href="index.html#produtos" class="nav-link">Produtos</a>
+    <a href="index.html#sobre"    class="nav-link">Sobre</a>
+    <a href="index.html#planos"   class="nav-link">Planos</a>
+    <a href="index.html#galeria"  class="nav-link">Galeria</a>
+    <a href="index.html#contato"  class="nav-link">Contato</a>
+    <a href="vitrine.html" class="nav-link nav-vitrine">
+      <i class="fas fa-store"></i> Vitrine
+    </a>
+    <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="nav-wpp-mob" target="_blank" rel="noopener">
+      <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+  </nav>
+
+  <!-- Iframe da vitrine -->
+  <div id="vitrineWrap">
+    <iframe
+      id="vitrineFrame"
+      src="https://dinox.egestor.com.br/vitrine/"
+      title="Vitrine Dinox — Catálogo de produtos"
+      allowfullscreen
+      loading="eager">
+    </iframe>
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="wpp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Rodapé MonteSite -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script>
+    /* Menu mobile — funciona igual ao script.js */
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu    = document.getElementById('navMenu');
+    const navOverlay = document.getElementById('navOverlay');
+    const navClose   = document.getElementById('navClose');
+
+    function openMenu() {
+      navMenu.classList.add('open');
+      navOverlay.style.display = 'block';
+      requestAnimationFrame(() => navOverlay.classList.add('active'));
+      menuToggle.classList.add('active');
+      menuToggle.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'auto';
+    }
+    function closeMenu() {
+      navMenu.classList.remove('open');
+      navOverlay.classList.remove('active');
+      menuToggle.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => { navOverlay.style.display = ''; }, 320);
+    }
+    menuToggle.addEventListener('click', () =>
+      navMenu.classList.contains('open') ? closeMenu() : openMenu()
+    );
+    navClose.addEventListener('click', closeMenu);
+    navOverlay.addEventListener('click', closeMenu);
+    navMenu.querySelectorAll('.nav-link, .nav-wpp-mob').forEach(l =>
+      l.addEventListener('click', closeMenu)
+    );
+
+    /* Ajuste dinâmico do iframe com o badge MonteSite */
+    function adjustIframe() {
+      const headerH = parseInt(
+        getComputedStyle(document.getElementById('header').querySelector('.header-inner')).height
+      ) || 80;
+      const badgeEl = document.getElementById('montesite-footer-badge');
+      const badgeH  = badgeEl ? badgeEl.offsetHeight : 0;
+      const wrap    = document.getElementById('vitrineWrap');
+      const top     = headerH;
+      const bottom  = badgeH;
+      wrap.style.top    = top + 'px';
+      wrap.style.bottom = bottom + 'px';
+    }
+
+    window.addEventListener('resize', adjustIframe);
+    /* Aguarda o badge MonteSite carregar e reajusta */
+    setTimeout(adjustIframe, 1200);
+    adjustIframe();
+  </script>
+
+</body>
+</html>

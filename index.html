@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinox</title>
+  <meta name="description" content="Dinox Instalações Comerciais — soluções completas em cozinhas profissionais, sistemas de exaustão, refrigeração e movelaria sob medida desde 2010.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dinox — Instalações Comerciais">
+  <meta property="og:description" content="Soluções completas em cozinhas profissionais, sistemas de exaustão, refrigeração e movelaria sob medida. Mais que fabricar, entregar solução.">
+  <meta property="og:image" content="images/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="header-inner container">
+      <a href="#inicio" class="header-logo">
+        <div class="logo-wrap">
+          <img src="images/logo.png" alt="Dinox Instalações Comerciais">
+        </div>
+      </a>
+
+      <nav id="desktopNav" aria-label="Menu principal">
+        <a href="#inicio"    class="nav-link active">Início</a>
+        <a href="#solucoes"  class="nav-link">Soluções</a>
+        <a href="#produtos"  class="nav-link">Produtos</a>
+        <a href="#sobre"     class="nav-link">Sobre</a>
+        <a href="#planos"    class="nav-link">Planos</a>
+        <a href="#galeria"   class="nav-link">Galeria</a>
+        <a href="#contato"   class="nav-link">Contato</a>
+        <a href="vitrine.html" class="nav-link nav-vitrine">
+          <i class="fas fa-store"></i> Vitrine
+        </a>
+        <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="btn-nav-cta" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Orçamento
+        </a>
+      </nav>
+
+      <button id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Overlay mobile -->
+  <div id="navOverlay" aria-hidden="true"></div>
+
+  <!-- Menu mobile -->
+  <nav id="navMenu" aria-label="Menu mobile">
+    <button id="navClose" aria-label="Fechar menu"><i class="fas fa-times"></i></button>
+    <div class="mob-logo">
+      <img src="images/logo.png" alt="Dinox">
+    </div>
+    <a href="#inicio"   class="nav-link">Início</a>
+    <a href="#solucoes" class="nav-link">Soluções</a>
+    <a href="#produtos" class="nav-link">Produtos</a>
+    <a href="#sobre"    class="nav-link">Sobre</a>
+    <a href="#planos"   class="nav-link">Planos</a>
+    <a href="#galeria"  class="nav-link">Galeria</a>
+    <a href="#contato"  class="nav-link">Contato</a>
+    <a href="vitrine.html" class="nav-link nav-vitrine">
+      <i class="fas fa-store"></i> Vitrine
+    </a>
+    <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="nav-wpp-mob" target="_blank" rel="noopener">
+      <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="inicio">
+    <div id="heroParticles" aria-hidden="true"></div>
+    <div class="hero-scan" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <span class="hero-badge reveal">
+        <i class="fas fa-award"></i> Instalações Comerciais desde 2010
+      </span>
+      <h1 class="hero-title">Dinox</h1>
+      <h2 class="hero-sub reveal">
+        Soluções completas em cozinhas profissionais,<br>
+        sistemas de exaustão e refrigeração
+      </h2>
+      <p class="hero-slogan reveal">Mais que fabricar, entregar solução.</p>
+      <div class="hero-btns reveal">
+        <a href="#contato" class="btn-primary">
+          <i class="fas fa-file-alt"></i> Solicitar orçamento
+        </a>
+        <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="btn-outline" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="vitrine.html" class="btn-vitrine-hero">
+          <i class="fas fa-store"></i> Ver vitrine
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats banner -->
+  <div class="stats-banner">
+    <div class="container stats-inner">
+      <div class="stat reveal">
+        <span class="stat-num">15+</span>
+        <span class="stat-label">Anos de experiência</span>
+      </div>
+      <div class="stat-div" aria-hidden="true"></div>
+      <div class="stat reveal">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Projetos entregues</span>
+      </div>
+      <div class="stat-div" aria-hidden="true"></div>
+      <div class="stat reveal">
+        <span class="stat-num">300+</span>
+        <span class="stat-label">Clientes atendidos</span>
+      </div>
+      <div class="stat-div" aria-hidden="true"></div>
+      <div class="stat reveal">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Áreas de atuação</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ SOLUÇÕES ═══════════ -->
+  <section id="solucoes" class="section">
+    <div class="container">
+      <span class="section-tag reveal">O que fazemos</span>
+      <h2 class="section-title light reveal">Nossas soluções</h2>
+      <p class="section-sub light reveal">
+        Do projeto à entrega final — atendemos todas as etapas com equipe técnica habilitada
+        e compromisso com prazo e qualidade.
+      </p>
+      <div class="solucoes-grid">
+
+        <div class="solucao-card reveal">
+          <div class="sol-icon"><i class="fas fa-utensils"></i></div>
+          <h3>Cozinhas profissionais</h3>
+          <p>Projeto, fabricação e instalação completa de cozinhas profissionais — do fluxo operacional ao acabamento final.</p>
+        </div>
+
+        <div class="solucao-card reveal">
+          <div class="sol-icon"><i class="fas fa-wind"></i></div>
+          <h3>Sistemas de exaustão</h3>
+          <p>Coifas, dutos e sistemas de exaustão com engenharia mecânica, ART e conformidade com todas as normativas técnicas.</p>
+        </div>
+
+        <div class="solucao-card reveal">
+          <div class="sol-icon"><i class="fas fa-snowflake"></i></div>
+          <h3>Refrigeração comercial</h3>
+          <p>Câmaras frigoríficas, expositores e sistemas de refrigeração para estabelecimentos comerciais e industriais.</p>
+        </div>
+
+        <div class="solucao-card reveal">
+          <div class="sol-icon"><i class="fas fa-industry"></i></div>
+          <h3>Movelaria inox</h3>
+          <p>Bancadas, pias, mesas de apoio e equipamentos sob medida em aço inox com durabilidade e acabamento profissional.</p>
+        </div>
+
+        <div class="solucao-card reveal">
+          <div class="sol-icon"><i class="fas fa-store"></i></div>
+          <h3>Movelaria MDF</h3>
+          <p>Balcões, vitrines e expositores em MDF para comércio, estudados ergonomicamente para cada tipo de negócio.</p>
+        </div>
+
+        <div class="solucao-card reveal">
+          <div class="sol-icon"><i class="fas fa-wrench"></i></div>
+          <h3>Manutenção especializada</h3>
+          <p>Manutenção de equipamentos de cozinha, refrigeração, gás, GLP, sistemas de exaustão e elétrica de equipamentos.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PRODUTOS ═══════════ -->
+  <section id="produtos" class="section section-alt">
+    <div class="container">
+      <span class="section-tag reveal">Portfólio</span>
+      <h2 class="section-title light reveal">Nossos produtos</h2>
+      <p class="section-sub light reveal">
+        Fabricação própria com controle total de qualidade — inox, MDF e sistemas integrados.
+      </p>
+      <div class="produtos-grid">
+
+        <article class="produto-card reveal">
+          <div class="produto-img">
+            <img src="images/produto-inox.jpg" alt="Mobiliário em aço inox Dinox">
+            <span class="produto-badge">Inox</span>
+          </div>
+          <div class="produto-body">
+            <h3>Mobiliário inox sob medida</h3>
+            <p>Bancadas, pias, mesas e armários em aço inox 304 — projetados para cada necessidade e fabricados com precisão.</p>
+            <a href="vitrine.html" class="btn-produto">
+              Ver catálogo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="produto-card reveal">
+          <div class="produto-img">
+            <img src="images/produto-exaustao.jpg" alt="Sistema de exaustão Dinox">
+            <span class="produto-badge">Exaustão</span>
+          </div>
+          <div class="produto-body">
+            <h3>Sistemas de exaustão completos</h3>
+            <p>Coifas, dutos e ventiladores industriais com departamento de engenharia próprio para emissão de ART e laudos técnicos.</p>
+            <a href="vitrine.html" class="btn-produto">
+              Ver catálogo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="produto-card reveal">
+          <div class="produto-img">
+            <img src="images/produto-refrigeracao.jpg" alt="Refrigeração comercial Dinox">
+            <span class="produto-badge">Refrigeração</span>
+          </div>
+          <div class="produto-body">
+            <h3>Refrigeração comercial</h3>
+            <p>Expositores, câmaras e sistemas frigoríficos para supermercados, restaurantes, padarias e estabelecimentos em geral.</p>
+            <a href="vitrine.html" class="btn-produto">
+              Ver catálogo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="produto-card reveal">
+          <div class="produto-img">
+            <img src="images/produto-mdf.jpg" alt="Movelaria MDF Dinox">
+            <span class="produto-badge">MDF</span>
+          </div>
+          <div class="produto-body">
+            <h3>Movelaria para comércio</h3>
+            <p>Balcões de atendimento, expositores e ilha de self-service em MDF — projetos exclusivos para cada tipo de negócio.</p>
+            <a href="vitrine.html" class="btn-produto">
+              Ver catálogo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Vitrine CTA -->
+      <div class="vitrine-banner reveal">
+        <div class="vitrine-banner-icon"><i class="fas fa-store"></i></div>
+        <div class="vitrine-banner-text">
+          <h3>Catálogo completo na vitrine online</h3>
+          <p>Navegue por todos os nossos produtos com especificações técnicas, fotos e valores. Faça seu pedido diretamente pela vitrine, com agilidade e praticidade.</p>
+        </div>
+        <a href="vitrine.html" class="btn-vitrine-banner">
+          Acessar vitrine <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ SOBRE ═══════════ -->
+  <section id="sobre" class="section section-sobre">
+    <div class="container">
+      <div class="sobre-inner">
+
+        <div class="sobre-left reveal-left">
+          <span class="section-tag light">Nossa história</span>
+          <h2 class="section-title light">Mais que fabricar,<br>entregar solução.</h2>
+          <p class="sobre-text">
+            Nossa trajetória começou em 2010 dentro de uma grande indústria voltada para instalações comerciais.
+            Foi nesse ambiente que nasceu o entendimento de que um bom projeto vai muito além da fabricação —
+            envolve fluxo operacional, ergonomia, prazo e responsabilidade com o cliente.
+          </p>
+          <p class="sobre-text">
+            Diante das falhas que víamos no mercado, surgiu a decisão de fazer diferente: elevar o padrão de entrega
+            e oferecer soluções completas, funcionais e duráveis. Hoje, cada projeto é pensado para valorizar o
+            espaço de trabalho do cliente com eficiência e robustez.
+          </p>
+          <div class="sobre-timeline">
+            <div class="tl-item">
+              <span class="tl-year">2010</span>
+              <span class="tl-desc">Início da trajetória</span>
+            </div>
+            <div class="tl-item">
+              <span class="tl-year">2012</span>
+              <span class="tl-desc">Fundação da Dinox</span>
+            </div>
+            <div class="tl-item">
+              <span class="tl-year">2018</span>
+              <span class="tl-desc">Expansão de soluções</span>
+            </div>
+            <div class="tl-item">
+              <span class="tl-year">Hoje</span>
+              <span class="tl-desc">Referência regional</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre-right reveal-right">
+          <div class="valor-card">
+            <div class="valor-icon"><i class="fas fa-bullseye"></i></div>
+            <h3>Missão</h3>
+            <p>Desenvolver, fabricar e fornecer soluções completas em equipamentos e mobiliários sob medida, garantindo qualidade, funcionalidade e eficiência em cada projeto.</p>
+          </div>
+          <div class="valor-card">
+            <div class="valor-icon"><i class="fas fa-eye"></i></div>
+            <h3>Visão</h3>
+            <p>Consolidar-se como referência no mercado de cozinhas profissionais e ambientes comerciais, reconhecida pela excelência técnica e confiabilidade.</p>
+          </div>
+          <div class="valor-card valores-destaque">
+            <div class="valor-icon"><i class="fas fa-star"></i></div>
+            <h3>Valores</h3>
+            <ul class="valores-list">
+              <li><i class="fas fa-check"></i> Compromisso com o cliente</li>
+              <li><i class="fas fa-check"></i> Qualidade e durabilidade</li>
+              <li><i class="fas fa-check"></i> Agilidade nos prazos</li>
+              <li><i class="fas fa-check"></i> Transparência nas relações</li>
+              <li><i class="fas fa-check"></i> Inovação com foco prático</li>
+              <li><i class="fas fa-check"></i> Responsabilidade técnica</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PLANOS ═══════════ -->
+  <section id="planos" class="section section-planos">
+    <div class="container">
+      <span class="section-tag reveal">Manutenção contínua</span>
+      <h2 class="section-title light reveal">Plano de manutenção</h2>
+      <p class="section-sub light reveal">
+        Mantenha sua cozinha sempre em operação com profissionais habilitados e uniformizados.
+      </p>
+
+      <div class="plano-destaque reveal">
+        <div class="plano-header">
+          <div class="plano-icon"><i class="fas fa-tools"></i></div>
+          <div>
+            <h3>Contrato de manutenção continuada</h3>
+            <p class="plano-sub">Cozinhas profissionais e refrigeração</p>
+          </div>
+        </div>
+        <p class="plano-desc">
+          Contrato de prestação de serviços de manutenções contínuas para cozinhas profissionais e refrigeração,
+          com profissionais devidamente habilitados tecnicamente e uniformizados — eliminando a necessidade de
+          contratar fornecedores diferentes para cada área.
+        </p>
+        <div class="plano-grid">
+          <div class="plano-item">
+            <i class="fas fa-snowflake"></i>
+            <span>Refrigeração comercial</span>
+          </div>
+          <div class="plano-item">
+            <i class="fas fa-fire"></i>
+            <span>Gás e centrais GLP</span>
+          </div>
+          <div class="plano-item">
+            <i class="fas fa-wind"></i>
+            <span>Sistemas de exaustão</span>
+          </div>
+          <div class="plano-item">
+            <i class="fas fa-bolt"></i>
+            <span>Elétrica de equipamentos</span>
+          </div>
+          <div class="plano-item">
+            <i class="fas fa-utensils"></i>
+            <span>Equipamentos de cozinha</span>
+          </div>
+          <div class="plano-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>Profissionais habilitados</span>
+          </div>
+        </div>
+        <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20plano%20de%20manuten%C3%A7%C3%A3o." class="btn-wpp-grande" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          <span class="btn-wpp-text">
+            <span>Quero saber mais</span>
+            <span class="btn-wpp-sub">Falar com um especialista</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ DEPOIMENTOS ═══════════ -->
+  <section id="depoimentos" class="section section-depo">
+    <div class="container">
+      <span class="section-tag reveal">Avaliações</span>
+      <h2 class="section-title dark reveal">O que dizem sobre nós</h2>
+      <p class="section-sub reveal">
+        Avalie também no Google:
+        <a href="https://www.google.com/search?q=Grupo+Dinox" class="google-link" target="_blank" rel="noopener">
+          <i class="fab fa-google"></i> Grupo Dinox
+        </a>
+      </p>
+
+      <div class="depo-grid">
+
+        <div class="depo-card reveal">
+          <div class="depo-stars" aria-label="5 estrelas">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="depo-text">"Profissionais extremamente competentes. Entregaram o projeto da nossa cozinha no prazo combinado, com acabamento impecável e total assistência pós-instalação."</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">M</div>
+            <div>
+              <strong>Marcos Henrique</strong>
+              <span>Restaurante Sabor &amp; Arte</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card reveal">
+          <div class="depo-stars" aria-label="5 estrelas">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="depo-text">"O sistema de exaustão que instalaram na nossa padaria é de excelente qualidade. Trouxeram toda a documentação técnica (ART) e resolveram tudo em um só fornecedor."</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">C</div>
+            <div>
+              <strong>Carla Ribeiro</strong>
+              <span>Padaria Trigo &amp; Mel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card reveal">
+          <div class="depo-stars" aria-label="5 estrelas">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="depo-text">"Optamos pelo plano de manutenção e foi a melhor decisão. Não precisamos mais lidar com diferentes prestadores para refrigeração, gás e elétrica. Um contato só resolve tudo."</p>
+          <div class="depo-autor">
+            <div class="depo-avatar">R</div>
+            <div>
+              <strong>Roberto Alves</strong>
+              <span>Rede de Supermercados</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ GALERIA ═══════════ -->
+  <section id="galeria" class="section section-galeria">
+    <div class="container">
+      <span class="section-tag reveal">Nossos projetos</span>
+      <h2 class="section-title light reveal">Galeria de trabalhos</h2>
+      <p class="section-sub light reveal">
+        Conheça alguns dos projetos entregues pela Dinox — cozinhas profissionais,
+        sistemas de exaustão, refrigeração e movelaria sob medida.
+      </p>
+      <div class="gal-grid">
+
+        <div class="gal-item reveal" data-index="0">
+          <img class="gal-img" src="images/gal-01.jpg" alt="Cozinha profissional com iluminação LED — projeto Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="1">
+          <img class="gal-img" src="images/gal-02.jpg" alt="Ambiente de restaurante com balcão buffet — Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="2">
+          <img class="gal-img" src="images/gal-03.jpg" alt="Bancadas e mesas em aço inox — movelaria Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="3">
+          <img class="gal-img" src="images/gal-04.jpg" alt="Balcão balcão buffet escuro com inox — instalação Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="4">
+          <img class="gal-img" src="images/gal-05.jpg" alt="Fogão industrial de aço inox — Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="5">
+          <img class="gal-img" src="images/gal-06.jpg" alt="Bancada inox com cuba dupla — cozinha profissional Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="6">
+          <img class="gal-img" src="images/gal-07.jpg" alt="Cozinha industrial com coifa e equipamentos inox — Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="7">
+          <img class="gal-img" src="images/gal-08.jpg" alt="Buffet self-service em operação — projeto Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="8">
+          <img class="gal-img" src="images/gal-09.jpg" alt="Equipamento inox @groupdinox — fabricação própria">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="9">
+          <img class="gal-img" src="images/gal-10.jpg" alt="Coifa de exaustão em aço inox — Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="10">
+          <img class="gal-img" src="images/gal-11.jpg" alt="Refrigerador embutido sob bancada — instalação Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+        <div class="gal-item reveal" data-index="11">
+          <img class="gal-img" src="images/gal-12.jpg" alt="Sistema de exaustão com filtros inox — Dinox">
+          <div class="gal-overlay"><i class="fas fa-expand-alt"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lbOverlay" class="lb-overlay" role="dialog" aria-modal="true" aria-label="Visualizador de imagem">
+    <button class="lb-close" id="lbClose" aria-label="Fechar"><i class="fas fa-times"></i></button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="">
+    </div>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Próxima"><i class="fas fa-chevron-right"></i></button>
+    <div class="lb-counter" id="lbCounter">1 / 12</div>
+  </div>
+
+  <!-- ═══════════ CONTATO ═══════════ -->
+  <section id="contato" class="section section-contato">
+    <div class="container">
+      <span class="section-tag reveal">Fale conosco</span>
+      <h2 class="section-title light reveal">Entre em contato</h2>
+      <p class="section-sub light reveal">Solicite um orçamento ou tire suas dúvidas com nossa equipe.</p>
+
+      <div class="contato-inner">
+        <div class="contato-info">
+
+          <a href="https://wa.me/554535269700" class="contato-card reveal" target="_blank" rel="noopener">
+            <div class="contato-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="contato-texto">
+              <strong>WhatsApp</strong>
+              <span>(45) 3526-9700</span>
+            </div>
+          </a>
+
+          <a href="tel:+554535269700" class="contato-card reveal">
+            <div class="contato-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contato-texto">
+              <strong>Telefone</strong>
+              <span>(45) 3526-9700</span>
+            </div>
+          </a>
+
+          <a href="mailto:marcio@grupodinox.com.br" class="contato-card reveal">
+            <div class="contato-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contato-texto">
+              <strong>E-mail</strong>
+              <span>marcio@grupodinox.com.br</span>
+            </div>
+          </a>
+
+          <div class="contato-card reveal">
+            <div class="contato-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contato-texto">
+              <strong>Endereço</strong>
+              <span>Rua Theodoro Risden, 227</span>
+            </div>
+          </div>
+
+          <div class="contato-card reveal">
+            <div class="contato-icon"><i class="fas fa-clock"></i></div>
+            <div class="contato-texto">
+              <strong>Horário de atendimento</strong>
+              <span>Seg–Sex: 7h30–12h00 | 13h30–17h00</span>
+            </div>
+          </div>
+
+          <div class="contato-social reveal">
+            <a href="https://www.instagram.com/groupdinox" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/grupodinox" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <div class="contato-map reveal">
+          <iframe
+            loading="lazy"
+            src="https://maps.google.com/maps?q=Rua+Theodoro+Risden+227&output=embed&z=15"
+            title="Localização Dinox — Rua Theodoro Risden, 227"
+            width="100%"
+            height="100%"
+            style="border:0"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="images/logo.png" alt="Dinox Instalações Comerciais" class="footer-logo">
+        </div>
+        <p>Soluções completas em cozinhas profissionais, sistemas de exaustão, refrigeração e movelaria sob medida.</p>
+        <p class="footer-cnpj">CNPJ: 53.899.747/0001-90</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#planos">Planos</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-contato">
+        <h4>Contato</h4>
+        <p><i class="fas fa-phone-alt"></i> (45) 3526-9700</p>
+        <p><i class="fas fa-envelope"></i> marcio@grupodinox.com.br</p>
+        <p><i class="fas fa-map-marker-alt"></i> Rua Theodoro Risden, 227</p>
+        <p><i class="fas fa-clock"></i> Seg–Sex: 7h30–17h00</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/groupdinox" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/grupodinox" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2025 Dinox Instalações Comerciais. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/554535269700?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="wpp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Rodapé MonteSite -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
